@@ -1,0 +1,4 @@
+service: user-api
+replicas: 49
+image: myregistry.com/user-api:1.4.2
+env:

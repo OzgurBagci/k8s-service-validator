@@ -1,0 +1,3 @@
+service: no-api
+replicas: 1
+image: myregistry.com/user-api:1.4.2

@@ -1,0 +1,36 @@
+{
+  "summary": {
+    "total_files_scanned": 10,
+    "valid_files_count": 5,
+    "invalid_files_count": 5,
+    "total_issues_found": 5
+  },
+  "registry_counts": {
+    "yourregistry.com": 3,
+    "myregistry.com": 2
+  },
+  "valid_files": [
+    "nested2/other_registry.yml",
+    "no_env.yaml",
+    "nested2/nested2_nested/nested2_nested_nested/other_registry.yaml",
+    "nested/no_env.yml",
+    "nested2/nested2_nested/other_registry.yaml"
+  ],
+  "invalid_files": {
+    "no_replicas.yaml": [
+      "'replicas' must be an integer between 1 and 50"
+    ],
+    "basic.yaml": [
+      "'replicas' must be an integer between 1 and 50"
+    ],
+    "nested/basic.yaml": [
+      "'replicas' must be an integer between 1 and 50"
+    ],
+    "basic.yml": [
+      "'image' field ('user-api:1.4.2') does not match pattern '<registry>/<service>:<version>'"
+    ],
+    "nested/basic.yml": [
+      "'image' field ('user-api:1.4.2') does not match pattern '<registry>/<service>:<version>'"
+    ]
+  }
+}
